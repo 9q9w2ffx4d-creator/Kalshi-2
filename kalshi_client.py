@@ -93,7 +93,7 @@ class KalshiClient:
         return headers
 
     def _url(self, path: str) -> str:
-        return f"{self.base_url}{self.API_PATH_PREFIX}{path}"
+        return f"{self.base_url}{path}"
 
     def _get(self, path: str, params: Optional[Dict] = None) -> Any:
         r = self._session.get(
