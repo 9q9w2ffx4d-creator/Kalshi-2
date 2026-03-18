@@ -1,0 +1,15 @@
+# Private key — NEVER commit this
+kalshi_private_key.pem
+
+# Environment variables
+.env
+
+# Runtime database
+positions.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
